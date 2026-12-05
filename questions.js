@@ -104,7 +104,7 @@ export const questions = [
   {
     "section": "Activations & outputs",
     "category": "Forward pass",
-    "prompt": "A ReLU unit receives z₁ = 2 and z₂ = −1, with w₀ⱼ = 0.5, w₁ⱼ = 1 and w₂ⱼ = 2. What are its preactivation sⱼ and output zⱼ?",
+    "prompt": "A ReLU unit receives x₁ = 2 and x₂ = −1, with w₀ⱼ = 0.5, w₁ⱼ = 1 and w₂ⱼ = 2. What are its preactivation sⱼ and output zⱼ?",
     "options": [
       "sⱼ = 0.5, zⱼ = 0.5",
       "sⱼ = −0.5, zⱼ = 0",
